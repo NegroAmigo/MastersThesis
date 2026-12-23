@@ -16,3 +16,6 @@
 *.toc
 .olcli.json
 .olcli-base
+*.lol
+*.pdf
+*.synctex.gz
