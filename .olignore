@@ -1,0 +1,4 @@
+# Keep local working notes out of the Overleaf project (olcli already skips dotfiles).
+CLAUDE.md
+THESIS.md
+docs/

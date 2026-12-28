@@ -20,3 +20,8 @@
 *.pdf
 *.synctex.gz
 .vscode
+CLAUDE.md
+THESIS.md
+.claude
+docs
+README.md
